@@ -1,0 +1,20 @@
+name = "chebotarev"
+defaultTargets = ["Chebotarev"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+pp.unicode.fun = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "dedekind_zeta"
+git = "https://github.com/AxiomMath/DedekindZetaZeroFree"
+rev = "15f9d0d31f2336fbc38f8c111e8d3b46e337bfe4"
+
+[[lean_lib]]
+name = "Chebotarev"

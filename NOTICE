@@ -1,0 +1,74 @@
+chebotarev: an effective Chebotarev density theorem with the Bach–Sorenson constants, in Lean 4
+Copyright 2026 Touko Ursin
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes, or is derived from, the works listed below. Each is licensed under the
+Apache License, Version 2.0.
+
+1. erh-totally-real
+   https://github.com/AxiomMath/erh-totally-real, commit c578e9b1b80b7d649bde82eb8f0ff02d176ae301.
+   Copyright its authors; see its NOTICE, reproduced below.
+
+   - Chebotarev/Upstream.lean contains material copied from erh-totally-real. Namespace New of
+     that file is copied from the beginning of lean/Lib/Analytic/HeckeHalfPlane.lean, up to and
+     including the lemma entireRayHeckeL_eq_of_isEntireRayHeckeL. Changes, made on 2026-11-29:
+     the module header and the six imports were replaced by "import Mathlib" and one import of
+     DedekindZetaZeroFree; the module docstring was replaced; the modifiers "public" and
+     "@[expose]" were removed; the later lemmas of the upstream file were left out. The two
+     declarations in namespace LiteratureERH reproduce the statements of the theorems
+     LiteratureERH.cm_poleRemovedZeta and LiteratureERH.centralConj_poleRemovedZeta of main.lean.
+     Changes, made on 2026-11-29: each is declared as an axiom (no proof from main.lean is
+     included) and its docstring was edited. The file says so in its header.
+   - Chebotarev/CompletedGen.lean and Chebotarev/CompletedB.lean contain a few proof lines that
+     follow lean/Lib/Analytic/AbelianDedekindZeta.lean,
+     lean/New/Congruences/FirstOrder/OddClasses.lean and lean/Lib/Analytic/HeckeHalfPlane.lean,
+     adapted on 2026-11-29. Each file says so in its header.
+
+   The NOTICE file of erh-totally-real at that commit reads:
+
+    GRH: a Lean 4 proof of the Generalized Riemann Hypothesis for Dirichlet L-functions (readable edition)
+    Copyright 2026 Anthropic, PBC
+
+    This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+    This product is a rewriting of Levent Alpöge's Lean proof (see README.md). src/Statements.lean and the names and
+    types of the five theorems in src/Main.lean are taken from that proof unchanged; lakefile.toml is adapted from it.
+
+    This product depends on, but does not include, Lean 4 (https://github.com/leanprover/lean4) and Mathlib
+    (https://github.com/leanprover-community/mathlib4), both under the Apache License, Version 2.0, and Mathlib's
+    dependencies. The build tool fetches Mathlib and its dependencies from their public repositories at the revisions
+    pinned in lake-manifest.json: batteries, aesop, Qq, ProofWidgets4, import-graph, LeanSearchClient and plausible
+    under the Apache License, Version 2.0, and Cli (leanprover/lean4-cli) under the MIT License (Copyright (c) 2021
+    mhuisi).
+
+    Some declarations, or parts of their proofs, adapt definitions, statements and proofs from Mathlib, with changes
+    (copyright the Mathlib authors, Apache License, Version 2.0).
+    See ATTRIBUTION.md.
+
+   (The text is that of the NOTICE file of https://github.com/lsernau/grh-lean, on which
+   erh-totally-real builds. The file ATTRIBUTION.md it refers to lists declarations in other
+   files of erh-totally-real. None of them is included in this product.)
+
+2. DedekindZetaZeroFree
+   https://github.com/AxiomMath/DedekindZetaZeroFree, commit
+   15f9d0d31f2336fbc38f8c111e8d3b46e337bfe4. Copyright its authors. It has no NOTICE file at that
+   commit.
+
+   - Chebotarev/Stage2/GrowthA.lean contains proof lines that follow
+     DedekindZetaZeroFree/LFunctions/Hecke/PartialRayZetaRegularization.lean,
+     DedekindZetaZeroFree/LFunctions/Hecke/ParityReciprocalGammaFactors.lean and
+     DedekindZetaZeroFree/LFunctions/Hecke/RayCharacterEntireContinuation.lean, adapted on
+     2026-11-29 and 2026-11-30. The file says so in its header.
+   - Chebotarev/CompletedGen.lean contains a few proof lines that follow
+     DedekindZetaZeroFree/LFunctions/Hecke/FunctionalEquation/Principal.lean, adapted on
+     2026-11-29. The file says so in its header.
+
+This product depends on, but does not include, the following, which the build tool fetches from
+their public repositories at the revisions pinned in lake-manifest.json: Lean 4
+(https://github.com/leanprover/lean4), Mathlib (https://github.com/leanprover-community/mathlib4),
+DedekindZetaZeroFree with the class-field-theory library it vendors, TauCeti
+(https://github.com/TauCetiProject/TauCeti), batteries, aesop, Qq, ProofWidgets4, import-graph,
+LeanSearchClient and plausible, all under the Apache License, Version 2.0, and Cli
+(leanprover/lean4-cli) under the MIT License (Copyright (c) 2021 mhuisi). No MIT-licensed code is
+included in this repository.
